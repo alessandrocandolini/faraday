@@ -1,8 +1,12 @@
 [![Compile and run tests](https://github.com/alessandrocandolini/faraday/actions/workflows/ci.yml/badge.svg)](https://github.com/alessandrocandolini/faraday/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/alessandrocandolini/faraday/graph/badge.svg?token=ETZTKvsBIk)](https://codecov.io/gh/alessandrocandolini/faraday)
 
-# faraday
+# Faraday
 
-drop-in replacement for [codex-cli](https://developers.openai.com/codex/cli/) "caged" inside docker containers, to provide extra safety guarantees
+Faraday is a drop-in replacement for the [Codex CLI](https://developers.openai.com/codex/cli/) that runs the agent inside Docker containers to enforce an external isolation perimeter and provide stronger safety guarantees.
+
+Isolation is enforced outside the agent process, at the container / VM boundary, by executing Codex within a fixed perimeter (filesystem, network, environment), removing ambient access and requiring explicit, auditable capabilities.
+
+Dockerisation is not a perfect security boundary and container escapes are possible. Nevertheless, it enforces isolation outside the agent process and materially narrows the attack surface relative to in-process controls, while attempting to preserve the ergonomics of the original tool.
 
 ## How to build and run locally
 

@@ -1,4 +1,8 @@
+[![Compile and run tests](https://github.com/alessandrocandolini/faraday/actions/workflows/ci.yml/badge.svg)](https://github.com/alessandrocandolini/faraday/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/alessandrocandolini/faraday/graph/badge.svg?token=ETZTKvsBIk)](https://codecov.io/gh/alessandrocandolini/faraday)
+
 # faraday
+
+drop-in replacement for [codex-cli](https://developers.openai.com/codex/cli/) "caged" inside docker containers, to provide extra safety guarantees
 
 ## How to build and run locally
 
